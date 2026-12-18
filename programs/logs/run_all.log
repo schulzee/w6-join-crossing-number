@@ -1,10 +1,10 @@
 check_lemmas             exit=0 ALL OK=True (0.1 s)
 q_slots_6                exit=0 ALL OK=True (0.0 s)
 check_upper_24           exit=0 ALL OK=True (1.0 s)
-upper_family_24          exit=0 ALL OK=True (6.0 s)
+upper_family_24          exit=0 ALL OK=True (5.8 s)
 upper_breakdown_2_10     exit=0 ALL OK=True (0.1 s)
-check_round2_80          exit=0 ALL OK=True (6.7 s)
-check_round2_160         exit=0 ALL OK=True (81.1 s)
+check_round2_80          exit=0 ALL OK=True (6.2 s)
+check_round2_160         exit=0 ALL OK=True (80.5 s)
 stress_test              exit=0 ALL OK=True (0.0 s)
 Python 3.12.12
 AGGREGATE ALL OK: True

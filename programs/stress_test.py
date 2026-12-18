@@ -9,9 +9,13 @@ drawing D_0 of Section 5:
   - duplicate the inner apex t_in three times (Section 5, duplication with d = 7).
 
 Part A checks with exact arithmetic that, in the inner disc, the spokes e_1..e_5 and the
-rerouted piece h M cross the star of t_in exactly 4 times, that the star of t_in does not
-meet the rim, and that the outer disc holds only the segment M v_0 (no crossing there).
-Part B evaluates the counts for the three copies (by the duplication count of Section 5):
+rerouted piece h M cross the star of t_in exactly 4 times, and that the star of t_in does not
+meet the rim. For the piece h M it checks only that M is the midpoint of v_3 v_4 and that h is
+on the inner side of the line v_3 v_4; the outer segment M v_0 is not constructed. That it
+meets no other edge follows from the convexity of the hexagon (the outer disc holds no other
+edge after the deletion of t_out).
+Part B evaluates the counts for the three copies by the duplication count of Section 5, not
+by a geometric check of the three-copy drawing:
 P = 3 * Z(7) = 27, S = 3 * 4 = 12, x = b = 1; total 40 >= T(3) = 17. It then compares
 S with the value 6|A| = 18 of the local step, and evaluates the deletion inequality of
 Theorem 7.1(e) and the bound D(s) >= K' of Lemma 8.4(i), both of which this drawing violates.
@@ -51,7 +55,7 @@ ok = True
 V = [(Fr(x), Fr(y)) for x, y in [(20, 0), (10, 20), (-10, 20), (-20, 0), (-10, -20), (10, -20)]]
 h = (Fr(0), Fr(0)); tin = (Fr(2), Fr(1)); M = (Fr(-15), Fr(-10))
 okA = M == ((V[3][0] + V[4][0]) / 2, (V[3][1] + V[4][1]) / 2)
-# inner disc: spokes e_1..e_5, the rerouted piece h M of e_0, the star of t_in (6 rim edges + hub edge)
+# inner disc: spokes e_1..e_5, the rerouted piece h M of e_0, the star of t_in (6 edges to the rim + hub edge)
 spokes = [(h, V[l], ('spoke', l)) for l in range(1, 6)] + [(h, M, ('spoke', 0))]
 star = [(tin, V[k], ('ray', k)) for k in range(6)] + [(tin, h, ('inhub', 0))]
 pairs = sorted((e[1], f[1]) for (a, b, e), (c, d, f) in itertools.product(spokes, star) if cross(a, b, c, d))

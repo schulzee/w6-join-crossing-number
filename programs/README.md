@@ -40,7 +40,7 @@ Seed 1 is used only for the random examples of `check_round2.py`, item 5 (not us
 | `upper_family.py 24` | the explicit family has exactly `T(n)` crossings for `n <= 24` | the parameters tried |
 | `upper_breakdown.py 2 ... 10` | the total `T(n)` | the crossing types |
 | `check_round2.py N` | items 1 to 6: the 36 clean pairs; the 114 and 108 orders and minimum `Q >= 4` (Remark after Lemma 8.3); identities on `Z_6`; the walk inequality (Lemma 8.2(iii)) for arc sequences of length `<= 4`; `Phi < 0` and the final count `>= T(n) + 11` for all admissible tuples with `3 <= n <= N` (Proposition 9.1); random checks of Lemma 8.4; the counts of Lemma 6.3 | the minima, the largest `Phi` (`-21/2`), the number of tuples |
-| `stress_test.py` | Example 2.1: exactly four inner crossings (exact arithmetic); `P = 27`, `S = 12 < 18`, `x = b = 1`, total `40 >= T(3)`; the deletion inequality and Lemma 8.4(i) fail for this drawing | |
+| `stress_test.py` | Example 2.1: exactly four inner crossings (exact arithmetic); `P = 27`, `S = 12 < 18`, `x = b = 1` for the three copies by the duplication count (not a geometric check of the three-copy drawing), total `40 >= T(3)`; the deletion inequality and Lemma 8.4(i) fail for this drawing | |
 
 ## Numbering
 

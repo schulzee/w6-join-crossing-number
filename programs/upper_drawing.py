@@ -2,8 +2,8 @@
 
 Model: the rim C is the unit circle with v_j = exp(2 pi i j/6). Picture 1 = closed unit disk
 (inside of C); picture 2 = the outside of C mapped to the unit disk by z -> 1/conj(z)
-(rim vertices fixed). Inside: hub h and a = floor(n/2) apexes; spokes and their rim edges are
-straight segments in picture 1. Outside: c = ceil(n/2) apexes with straight rim edges in picture 2;
+(rim vertices fixed). Inside: hub h and a = floor(n/2) apexes; spokes and their edges to the rim are
+straight segments in picture 1. Outside: c = ceil(n/2) apexes with straight edges to the rim in picture 2;
 the edge from an outside apex to h is a straight segment in picture 2 to a boundary point P,
 then a straight segment in picture 1 from P to h (one rim crossing).
 Crossings are counted exactly with rational arithmetic (positions are rationals)."""
