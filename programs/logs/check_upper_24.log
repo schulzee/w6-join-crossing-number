@@ -1,0 +1,26 @@
+A. base drawing: inner crossings (spoke l, inner edge to v_k): [(0, 4), (0, 5), (1, 2), (1, 3), (2, 3), (5, 4)] | outer crossings: 0 | total with the rim crossing at P: 7 | True
+B. n=1: crossings 1 target 1 adjacent-pair crossings 0 pairs crossing twice 0 OK
+B. n=2: crossings 7 target 7 adjacent-pair crossings 0 pairs crossing twice 0 OK
+B. n=3: crossings 17 target 17 adjacent-pair crossings 0 pairs crossing twice 0 OK
+B. n=4: crossings 32 target 32 adjacent-pair crossings 0 pairs crossing twice 0 OK
+B. n=5: crossings 51 target 51 adjacent-pair crossings 0 pairs crossing twice 0 OK
+B. n=6: crossings 75 target 75 adjacent-pair crossings 0 pairs crossing twice 0 OK
+B. n=7: crossings 103 target 103 adjacent-pair crossings 0 pairs crossing twice 0 OK
+B. n=8: crossings 136 target 136 adjacent-pair crossings 0 pairs crossing twice 0 OK
+B. n=9: crossings 173 target 173 adjacent-pair crossings 0 pairs crossing twice 0 OK
+B. n=10: crossings 215 target 215 adjacent-pair crossings 0 pairs crossing twice 0 OK
+B. n=11: crossings 261 target 261 adjacent-pair crossings 0 pairs crossing twice 0 OK
+B. n=12: crossings 312 target 312 adjacent-pair crossings 0 pairs crossing twice 0 OK
+B. n=13: crossings 367 target 367 adjacent-pair crossings 0 pairs crossing twice 0 OK
+B. n=14: crossings 427 target 427 adjacent-pair crossings 0 pairs crossing twice 0 OK
+B. n=15: crossings 491 target 491 adjacent-pair crossings 0 pairs crossing twice 0 OK
+B. n=16: crossings 560 target 560 adjacent-pair crossings 0 pairs crossing twice 0 OK
+B. n=17: crossings 633 target 633 adjacent-pair crossings 0 pairs crossing twice 0 OK
+B. n=18: crossings 711 target 711 adjacent-pair crossings 0 pairs crossing twice 0 OK
+B. n=19: crossings 793 target 793 adjacent-pair crossings 0 pairs crossing twice 0 OK
+B. n=20: crossings 880 target 880 adjacent-pair crossings 0 pairs crossing twice 0 OK
+B. n=21: crossings 971 target 971 adjacent-pair crossings 0 pairs crossing twice 0 OK
+B. n=22: crossings 1067 target 1067 adjacent-pair crossings 0 pairs crossing twice 0 OK
+B. n=23: crossings 1167 target 1167 adjacent-pair crossings 0 pairs crossing twice 0 OK
+B. n=24: crossings 1272 target 1272 adjacent-pair crossings 0 pairs crossing twice 0 OK
+ALL OK: True

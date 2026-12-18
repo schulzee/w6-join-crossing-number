@@ -1,0 +1,9 @@
+1. (a) Q(A_s,A_t) = 9 - delta: True
+   (b) relaxation: moved-label orders: 114 min Q(A_s, .) = 4
+   (c) cut orders: 108 (disjoint from clean: True ; subset of (b): True ; (b) minus clean = (c): True ) min Q(A_s, .) = 4
+2. identities on Z_6: True
+3. walk inequality (r <= 4): True
+4. closing inequality (and final count >= T(n)+11) for 3 <= n <= 160: True (29930656 cases; largest value of 5p/2-2K'-o = -21/2 at n,p,b,qh,qb = (3, 3, 1, 0, 0))
+5. random D/V checks (min at occupied slot, 2V_l = D(l-1)+D(l)-p, gain bounds): True
+6. Lemma 6.3 counts: arcs give delta, leaves give dv (m = 6); five-leaf sums [4, 4, 4, 4, 4] : True
+ALL OK: True

@@ -1,0 +1,8 @@
+A. inner crossings (spoke l, star edge to v_k): [(1, 2), (1, 3), (2, 3), (5, 4)] -> 4 | checks: True
+B. n = 3: P = 27, S = 12, x = b = 1, total = 40, T(3) = 17
+   local step of subcase 2.2.3 asserts S >= 6|A| = 18; here S = 12 < 18: True
+   per star: crossings with the spokes = 4 >= 2 (hypothesis of subcase 2.2.3): True
+   deletion inequality (Theorem 7.1(e)) needs <= tau(3) - 1 = 9; one star takes part in 22: violated = True
+   Lemma 8.4(i) needs D(s) >= K' = 9; all three stars have the same slot, so D(s) = 0 there: violated = True
+This drawing is not a counterexample to Theorem 1.1: it has 40 crossings, more than T(3) = 17
+ALL OK: True

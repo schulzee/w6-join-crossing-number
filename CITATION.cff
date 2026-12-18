@@ -1,0 +1,69 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below. It is not peer reviewed. The formula is due to Zhou and Wang (2013)."
+title: "A complete proof of the crossing number of W_6 + D_n"
+version: "1.0"
+authors:
+  - alias: schulzee
+    name: "schulzee"
+date-released: 2026-12-18
+license:
+  - CC-BY-4.0
+  - MIT
+keywords:
+  - crossing number
+  - join product
+  - wheel
+  - Zarankiewicz's conjecture
+  - Berežný–Staš conjecture
+abstract: >-
+  A complete and self-contained proof that the crossing number of the join of the wheel W_6 with the
+  edgeless graph D_n is 9Z(n) + 5 floor(n/2) + n for every n >= 0, where Z(k) = floor(k/2) floor((k-1)/2),
+  conditional on Zarankiewicz's formula cr(K_{7,k}) = 9Z(k) for k <= n+2 (classical for n <= 8; for all k
+  by the 2026 OpenAI preprint and Schaefer-Stefankovic, arXiv:2611.21516). The formula was stated earlier by
+  Zhou and Wang (2013, in Chinese) under Zarankiewicz's conjecture for part size 7. The note analyses one step
+  of their proof (subcase 2.2.3), explains why it is not justified as written, and gives a drawing in which
+  the local claim fails; this drawing is not a counterexample to the theorem. The proof was written by AI
+  agents (Claude, Anthropic) and reviewed by AI referees of two model families; no human mathematician has
+  checked it.
+references:
+  - type: article
+    title: "On the crossing numbers of W6 x Sn"
+    authors:
+      - family-names: Zhou
+        given-names: Zhidong
+      - family-names: Wang
+        given-names: Jing
+    journal: "Operations Research Transactions"
+    volume: 17
+    issue: 2
+    start: 10
+    end: 18
+    year: 2013
+    url: "https://www.ort.shu.edu.cn/EN/abstract/abstract180.shtml"
+    notes: "In Chinese. Theorem 0.1 states the formula under Zarankiewicz's conjecture for m = 7."
+  - type: article
+    title: "On the crossing number of join of the wheel on six vertices with the discrete graph"
+    authors:
+      - family-names: Berežný
+        given-names: Štefan
+      - family-names: Staš
+        given-names: Michal
+    journal: "Carpathian Journal of Mathematics"
+    volume: 36
+    issue: 3
+    start: 381
+    end: 390
+    year: 2020
+    notes: "The conjecture for W_m + D_n."
+  - type: article
+    title: "Crossing numbers of complete graphs: the independent odd crossing number"
+    authors:
+      - family-names: Schaefer
+        given-names: Marcus
+      - family-names: Štefankovič
+        given-names: Daniel
+    year: 2026
+    identifiers:
+      - type: other
+        value: "arXiv:2611.21516"
+    notes: "Theorem 2: Zarankiewicz's formula for all part sizes."

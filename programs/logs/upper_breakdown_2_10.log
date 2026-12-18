@@ -1,0 +1,10 @@
+2 {('Rin', 'spoke'): 6} rim: 1 total 7 target 7
+3 {('Rin', 'spoke'): 6, ('Rout', 'Rout'): 6, ('Hout', 'Rout'): 3} rim: 2 total 17 target 17
+4 {('Rin', 'spoke'): 12, ('Rin', 'Rin'): 6, ('Hin', 'Rin'): 3, ('Rout', 'Rout'): 6, ('Hout', 'Rout'): 3} rim: 2 total 32 target 32
+5 {('Rin', 'spoke'): 12, ('Rin', 'Rin'): 6, ('Hin', 'Rin'): 3, ('Rout', 'Rout'): 18, ('Hout', 'Rout'): 9} rim: 3 total 51 target 51
+6 {('Rin', 'spoke'): 18, ('Rin', 'Rin'): 18, ('Hin', 'Rin'): 9, ('Rout', 'Rout'): 18, ('Hout', 'Rout'): 9} rim: 3 total 75 target 75
+7 {('Rin', 'spoke'): 18, ('Rin', 'Rin'): 18, ('Hin', 'Rin'): 9, ('Rout', 'Rout'): 36, ('Hout', 'Rout'): 18} rim: 4 total 103 target 103
+8 {('Rin', 'spoke'): 24, ('Rin', 'Rin'): 36, ('Hin', 'Rin'): 18, ('Rout', 'Rout'): 36, ('Hout', 'Rout'): 18} rim: 4 total 136 target 136
+9 {('Rin', 'spoke'): 24, ('Rin', 'Rin'): 36, ('Hin', 'Rin'): 18, ('Rout', 'Rout'): 60, ('Hout', 'Rout'): 30} rim: 5 total 173 target 173
+10 {('Rin', 'spoke'): 30, ('Rin', 'Rin'): 60, ('Hin', 'Rin'): 30, ('Rout', 'Rout'): 60, ('Hout', 'Rout'): 30} rim: 5 total 215 target 215
+ALL OK: True
